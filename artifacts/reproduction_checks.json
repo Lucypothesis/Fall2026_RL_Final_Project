@@ -1,0 +1,13 @@
+{
+  "tested_python": "3.12.3",
+  "reported_related_evaluation_traces_matched": 7200,
+  "reported_horizon_policy_summaries_matched": 18,
+  "reported_q_tables_retrained_and_matched": 60,
+  "episodes_per_retrained_configuration": 10000,
+  "recorded_learning_curve_rows_matched": 660,
+  "unit_tests_passed": 16,
+  "human_labels_used_for_policy_training": false,
+  "new_gpu_inference_calls_during_publication": 0,
+  "fresh_collection_test_during_publication": "mock only; not image experiment evidence",
+  "scope": "Final PPT main Method and Experiments; development pilots excluded"
+}

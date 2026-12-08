@@ -1,0 +1,30 @@
+{
+  "purpose": "Final PPT main Method/Experiments only; development pilots excluded",
+  "source_sha256": {
+    "count_control_rl.py": "2a6cf6d13145b29cc223a55e318d1bcbec9ad47280a2a039202483592ecc0514",
+    "dataset.json": "62bb0cb4a30a0fd97879d57380474916f22d3db10fc4df0153cf479bab6b77c0",
+    "human_review.csv": "a3031f4bf6659ed23d9d1342583e13bf72a78ec49ba494126c3a7924ff44a928",
+    "human_evaluation_rows.json": "19e7fcea1615ee5a46eb0c7e7f1e8865a5c199758856f3da2cf2ad9b98c57f1e",
+    "human_summary.json": "ed2d2fb96dac32143ac3235e19e204697b9c21674b53bda48d7531920c67527e",
+    "rl_count_control_v038.pptx": "5abc2f154fc2530bb43ce7ad196835130cf882cd75492ee72340fc872be46660"
+  },
+  "measured_image_nodes": 976,
+  "physical_originals": 16,
+  "train_originals": 8,
+  "test_originals": 8,
+  "actual_edits": 960,
+  "depth_counts": {
+    "0": 16,
+    "1": 64,
+    "2": 128,
+    "3": 256,
+    "4": 512
+  },
+  "human_labels_are_evaluation_only": true,
+  "algorithm_source_sha256": "2a6cf6d13145b29cc223a55e318d1bcbec9ad47280a2a039202483592ecc0514",
+  "export_changes": [
+    "AST-extracted final TD definitions; unused default episodes2000->10000",
+    "portable whitelisted paths; local runtime identifiers and private work logs omitted"
+  ],
+  "verification": "human_review_complete"
+}

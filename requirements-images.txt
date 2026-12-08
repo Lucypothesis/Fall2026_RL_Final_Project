@@ -1,0 +1,8 @@
+# Optional only. CPU evaluation/training uses the Python standard library.
+# Install a suitable CUDA PyTorch build first; observed experiment:2.6.0+cu124.
+torch==2.6.0
+diffusers==0.37.1
+transformers==5.9.0
+huggingface-hub==1.17.0
+accelerate==1.13.0
+Pillow==12.3.0

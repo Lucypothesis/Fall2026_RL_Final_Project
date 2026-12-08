@@ -1,0 +1,330 @@
+{
+  "status": "human_review_complete",
+  "by_horizon_policy": [
+    {
+      "horizon": 2,
+      "policy": "rule",
+      "related_evaluation_rows": 400,
+      "pending_joint": 0,
+      "human_joint_rate": 0.8875,
+      "mean_edits": 1.2375,
+      "final_quality_failure_rate": 0.0,
+      "source_group_interval": {
+        "source_groups": 8,
+        "mean": 0.8875000000000001,
+        "lower_95": 0.8250000000000001,
+        "upper_95": 0.95,
+        "unit": "source group; goals and algorithm seeds averaged within group",
+        "limitation": "Exploratory conditional interval; not independent image/goal trials or general accuracy",
+        "warning": "Few groups or identical outcomes can produce a degenerate interval; this is not proof of population certainty"
+      }
+    },
+    {
+      "horizon": 2,
+      "policy": "random",
+      "related_evaluation_rows": 400,
+      "pending_joint": 0,
+      "human_joint_rate": 0.1875,
+      "mean_edits": 1.12,
+      "final_quality_failure_rate": 0.015,
+      "source_group_interval": {
+        "source_groups": 8,
+        "mean": 0.1875,
+        "lower_95": 0.1525,
+        "upper_95": 0.22,
+        "unit": "source group; goals and algorithm seeds averaged within group",
+        "limitation": "Exploratory conditional interval; not independent image/goal trials or general accuracy",
+        "warning": "Few groups or identical outcomes can produce a degenerate interval; this is not proof of population certainty"
+      }
+    },
+    {
+      "horizon": 2,
+      "policy": "q_count_goal",
+      "related_evaluation_rows": 400,
+      "pending_joint": 0,
+      "human_joint_rate": 0.625,
+      "mean_edits": 1.0925,
+      "final_quality_failure_rate": 0.0,
+      "source_group_interval": {
+        "source_groups": 8,
+        "mean": 0.625,
+        "lower_95": 0.385,
+        "upper_95": 0.8425,
+        "unit": "source group; goals and algorithm seeds averaged within group",
+        "limitation": "Exploratory conditional interval; not independent image/goal trials or general accuracy",
+        "warning": "Few groups or identical outcomes can produce a degenerate interval; this is not proof of population certainty"
+      }
+    },
+    {
+      "horizon": 2,
+      "policy": "q_delta",
+      "related_evaluation_rows": 400,
+      "pending_joint": 0,
+      "human_joint_rate": 0.845,
+      "mean_edits": 1.135,
+      "final_quality_failure_rate": 0.0,
+      "source_group_interval": {
+        "source_groups": 8,
+        "mean": 0.845,
+        "lower_95": 0.7475,
+        "upper_95": 0.925,
+        "unit": "source group; goals and algorithm seeds averaged within group",
+        "limitation": "Exploratory conditional interval; not independent image/goal trials or general accuracy",
+        "warning": "Few groups or identical outcomes can produce a degenerate interval; this is not proof of population certainty"
+      }
+    },
+    {
+      "horizon": 2,
+      "policy": "sarsa_count_goal",
+      "related_evaluation_rows": 400,
+      "pending_joint": 0,
+      "human_joint_rate": 0.615,
+      "mean_edits": 1.08,
+      "final_quality_failure_rate": 0.0,
+      "source_group_interval": {
+        "source_groups": 8,
+        "mean": 0.615,
+        "lower_95": 0.38,
+        "upper_95": 0.8250000000000001,
+        "unit": "source group; goals and algorithm seeds averaged within group",
+        "limitation": "Exploratory conditional interval; not independent image/goal trials or general accuracy",
+        "warning": "Few groups or identical outcomes can produce a degenerate interval; this is not proof of population certainty"
+      }
+    },
+    {
+      "horizon": 2,
+      "policy": "sarsa_delta",
+      "related_evaluation_rows": 400,
+      "pending_joint": 0,
+      "human_joint_rate": 0.8425,
+      "mean_edits": 1.1275,
+      "final_quality_failure_rate": 0.0,
+      "source_group_interval": {
+        "source_groups": 8,
+        "mean": 0.8425,
+        "lower_95": 0.74,
+        "upper_95": 0.925,
+        "unit": "source group; goals and algorithm seeds averaged within group",
+        "limitation": "Exploratory conditional interval; not independent image/goal trials or general accuracy",
+        "warning": "Few groups or identical outcomes can produce a degenerate interval; this is not proof of population certainty"
+      }
+    },
+    {
+      "horizon": 3,
+      "policy": "rule",
+      "related_evaluation_rows": 400,
+      "pending_joint": 0,
+      "human_joint_rate": 0.975,
+      "mean_edits": 1.35,
+      "final_quality_failure_rate": 0.0,
+      "source_group_interval": {
+        "source_groups": 8,
+        "mean": 0.975,
+        "lower_95": 0.9375,
+        "upper_95": 1.0,
+        "unit": "source group; goals and algorithm seeds averaged within group",
+        "limitation": "Exploratory conditional interval; not independent image/goal trials or general accuracy",
+        "warning": "Few groups or identical outcomes can produce a degenerate interval; this is not proof of population certainty"
+      }
+    },
+    {
+      "horizon": 3,
+      "policy": "random",
+      "related_evaluation_rows": 400,
+      "pending_joint": 0,
+      "human_joint_rate": 0.195,
+      "mean_edits": 1.4325,
+      "final_quality_failure_rate": 0.0075,
+      "source_group_interval": {
+        "source_groups": 8,
+        "mean": 0.195,
+        "lower_95": 0.16,
+        "upper_95": 0.225,
+        "unit": "source group; goals and algorithm seeds averaged within group",
+        "limitation": "Exploratory conditional interval; not independent image/goal trials or general accuracy",
+        "warning": "Few groups or identical outcomes can produce a degenerate interval; this is not proof of population certainty"
+      }
+    },
+    {
+      "horizon": 3,
+      "policy": "q_count_goal",
+      "related_evaluation_rows": 400,
+      "pending_joint": 0,
+      "human_joint_rate": 0.705,
+      "mean_edits": 1.3675,
+      "final_quality_failure_rate": 0.0,
+      "source_group_interval": {
+        "source_groups": 8,
+        "mean": 0.705,
+        "lower_95": 0.4675,
+        "upper_95": 0.9075,
+        "unit": "source group; goals and algorithm seeds averaged within group",
+        "limitation": "Exploratory conditional interval; not independent image/goal trials or general accuracy",
+        "warning": "Few groups or identical outcomes can produce a degenerate interval; this is not proof of population certainty"
+      }
+    },
+    {
+      "horizon": 3,
+      "policy": "q_delta",
+      "related_evaluation_rows": 400,
+      "pending_joint": 0,
+      "human_joint_rate": 0.93,
+      "mean_edits": 1.33,
+      "final_quality_failure_rate": 0.0,
+      "source_group_interval": {
+        "source_groups": 8,
+        "mean": 0.93,
+        "lower_95": 0.86,
+        "upper_95": 0.9875,
+        "unit": "source group; goals and algorithm seeds averaged within group",
+        "limitation": "Exploratory conditional interval; not independent image/goal trials or general accuracy",
+        "warning": "Few groups or identical outcomes can produce a degenerate interval; this is not proof of population certainty"
+      }
+    },
+    {
+      "horizon": 3,
+      "policy": "sarsa_count_goal",
+      "related_evaluation_rows": 400,
+      "pending_joint": 0,
+      "human_joint_rate": 0.675,
+      "mean_edits": 1.3825,
+      "final_quality_failure_rate": 0.0025,
+      "source_group_interval": {
+        "source_groups": 8,
+        "mean": 0.675,
+        "lower_95": 0.44,
+        "upper_95": 0.87,
+        "unit": "source group; goals and algorithm seeds averaged within group",
+        "limitation": "Exploratory conditional interval; not independent image/goal trials or general accuracy",
+        "warning": "Few groups or identical outcomes can produce a degenerate interval; this is not proof of population certainty"
+      }
+    },
+    {
+      "horizon": 3,
+      "policy": "sarsa_delta",
+      "related_evaluation_rows": 400,
+      "pending_joint": 0,
+      "human_joint_rate": 0.915,
+      "mean_edits": 1.35,
+      "final_quality_failure_rate": 0.0,
+      "source_group_interval": {
+        "source_groups": 8,
+        "mean": 0.915,
+        "lower_95": 0.86,
+        "upper_95": 0.955,
+        "unit": "source group; goals and algorithm seeds averaged within group",
+        "limitation": "Exploratory conditional interval; not independent image/goal trials or general accuracy",
+        "warning": "Few groups or identical outcomes can produce a degenerate interval; this is not proof of population certainty"
+      }
+    },
+    {
+      "horizon": 4,
+      "policy": "rule",
+      "related_evaluation_rows": 400,
+      "pending_joint": 0,
+      "human_joint_rate": 0.9875,
+      "mean_edits": 1.3875,
+      "final_quality_failure_rate": 0.0,
+      "source_group_interval": {
+        "source_groups": 8,
+        "mean": 0.9875,
+        "lower_95": 0.9625,
+        "upper_95": 1.0,
+        "unit": "source group; goals and algorithm seeds averaged within group",
+        "limitation": "Exploratory conditional interval; not independent image/goal trials or general accuracy",
+        "warning": "Few groups or identical outcomes can produce a degenerate interval; this is not proof of population certainty"
+      }
+    },
+    {
+      "horizon": 4,
+      "policy": "random",
+      "related_evaluation_rows": 400,
+      "pending_joint": 0,
+      "human_joint_rate": 0.1925,
+      "mean_edits": 1.625,
+      "final_quality_failure_rate": 0.0075,
+      "source_group_interval": {
+        "source_groups": 8,
+        "mean": 0.1925,
+        "lower_95": 0.15,
+        "upper_95": 0.23249999999999998,
+        "unit": "source group; goals and algorithm seeds averaged within group",
+        "limitation": "Exploratory conditional interval; not independent image/goal trials or general accuracy",
+        "warning": "Few groups or identical outcomes can produce a degenerate interval; this is not proof of population certainty"
+      }
+    },
+    {
+      "horizon": 4,
+      "policy": "q_count_goal",
+      "related_evaluation_rows": 400,
+      "pending_joint": 0,
+      "human_joint_rate": 0.6875,
+      "mean_edits": 1.31,
+      "final_quality_failure_rate": 0.0,
+      "source_group_interval": {
+        "source_groups": 8,
+        "mean": 0.6875,
+        "lower_95": 0.4575,
+        "upper_95": 0.8899999999999999,
+        "unit": "source group; goals and algorithm seeds averaged within group",
+        "limitation": "Exploratory conditional interval; not independent image/goal trials or general accuracy",
+        "warning": "Few groups or identical outcomes can produce a degenerate interval; this is not proof of population certainty"
+      }
+    },
+    {
+      "horizon": 4,
+      "policy": "q_delta",
+      "related_evaluation_rows": 400,
+      "pending_joint": 0,
+      "human_joint_rate": 0.965,
+      "mean_edits": 1.385,
+      "final_quality_failure_rate": 0.0,
+      "source_group_interval": {
+        "source_groups": 8,
+        "mean": 0.965,
+        "lower_95": 0.935,
+        "upper_95": 0.995,
+        "unit": "source group; goals and algorithm seeds averaged within group",
+        "limitation": "Exploratory conditional interval; not independent image/goal trials or general accuracy",
+        "warning": "Few groups or identical outcomes can produce a degenerate interval; this is not proof of population certainty"
+      }
+    },
+    {
+      "horizon": 4,
+      "policy": "sarsa_count_goal",
+      "related_evaluation_rows": 400,
+      "pending_joint": 0,
+      "human_joint_rate": 0.6825,
+      "mean_edits": 1.26,
+      "final_quality_failure_rate": 0.0,
+      "source_group_interval": {
+        "source_groups": 8,
+        "mean": 0.6825,
+        "lower_95": 0.46499999999999997,
+        "upper_95": 0.8775,
+        "unit": "source group; goals and algorithm seeds averaged within group",
+        "limitation": "Exploratory conditional interval; not independent image/goal trials or general accuracy",
+        "warning": "Few groups or identical outcomes can produce a degenerate interval; this is not proof of population certainty"
+      }
+    },
+    {
+      "horizon": 4,
+      "policy": "sarsa_delta",
+      "related_evaluation_rows": 400,
+      "pending_joint": 0,
+      "human_joint_rate": 0.9475,
+      "mean_edits": 1.33,
+      "final_quality_failure_rate": 0.0,
+      "source_group_interval": {
+        "source_groups": 8,
+        "mean": 0.9475,
+        "lower_95": 0.91,
+        "upper_95": 0.9825,
+        "unit": "source group; goals and algorithm seeds averaged within group",
+        "limitation": "Exploratory conditional interval; not independent image/goal trials or general accuracy",
+        "warning": "Few groups or identical outcomes can produce a degenerate interval; this is not proof of population certainty"
+      }
+    }
+  ],
+  "warning": "Exploratory reuse of 8 inspected test originals; human labels never train policies; tasks/seeds are related"
+}

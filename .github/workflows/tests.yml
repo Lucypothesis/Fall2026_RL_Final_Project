@@ -1,0 +1,16 @@
+name: CPU reproducibility
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check frozen artifacts and reported results
+        run: |
+          python -m rl_count_control verify
+          python -m rl_count_control reproduce --output runs/ci_reproduced
+      - name: Algorithm, prompt, leakage and collection tests
+        run: python -m unittest discover -s tests -v

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rl-count-control"
+version = "1.0.0"
+description = "Tabular Q-learning and SARSA for measured image-count editing"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+plots = ["matplotlib>=3.8,<4"]
+
+[project.scripts]
+rl-count-control = "rl_count_control.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["rl_count_control*"]
