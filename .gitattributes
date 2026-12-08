@@ -1,0 +1,4 @@
+# Dataset and model hashes refer to exact bytes, including CSV line endings.
+# Disable checkout-time LF/CRLF conversion on all platforms.
+* -text
+*.csv whitespace=cr-at-eol
