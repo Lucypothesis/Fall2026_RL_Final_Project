@@ -8,8 +8,8 @@
       "sha256": "e3fc5c184531de208c3f9f6c77c2e9ac2be703e1c5dc23fee1b2234d02ca6629"
     },
     "rl_count_control_v044.pdf": {
-      "bytes": 11414604,
-      "sha256": "d0e3f999ab2c40e271ac3992fac46bb1b656e99a53e2798772972f63fe132997"
+      "bytes": 11440925,
+      "sha256": "4efe82497f80c6014ae9ce045f01c2757830be5d7d901fedbfeb8d1139f53894"
     }
   },
   "page_images": [
@@ -111,11 +111,11 @@
     },
     {
       "page": 13,
-      "file": "pages/page-13.jpg",
+      "file": "pages/page-13-numbering-fixed.jpg",
       "width": 1920,
       "height": 1080,
-      "bytes": 296943,
-      "sha256": "fd9ae103d838dfa3fec9eec15c9b2a0c50c598f8685d69361a29f058d6cc9542"
+      "bytes": 297823,
+      "sha256": "4c97d9b9b6bde99e13ed79da9d10f078e66d06909d5195da557268d52e62f4cf"
     },
     {
       "page": 14,
@@ -198,5 +198,6 @@
   "public_student_identifiers_masked": true,
   "embedded_thumbnail_refreshed": true,
   "private_submission_ppt_unchanged": true,
-  "speaker_notes_removed": true
+  "speaker_notes_removed": true,
+  "automatic_numbering_rendered": true
 }

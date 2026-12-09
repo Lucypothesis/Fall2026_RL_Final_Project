@@ -67,7 +67,7 @@ python -m rl_count_control train --output runs/retrained
 
 [![보고서 12쪽](reports/pages/page-12.jpg)](reports/pages/page-12.jpg)
 
-[![보고서 13쪽](reports/pages/page-13.jpg)](reports/pages/page-13.jpg)
+[![보고서 13쪽](reports/pages/page-13-numbering-fixed.jpg)](reports/pages/page-13-numbering-fixed.jpg)
 
 [![보고서 14쪽](reports/pages/page-14.jpg)](reports/pages/page-14.jpg)
 
