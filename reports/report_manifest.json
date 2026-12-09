@@ -1,15 +1,15 @@
 {
   "version": "v043",
   "pages": 22,
-  "source_ppt_sha256": "308f33e52219852c5ac4d8d454d26237eb2e262cf1592e01ea6c336559e0a2c7",
+  "source_ppt_sha256": "8da00260f51b1af83aa22ebbe17d38ac033db835c0850423c9d7c89cb1dc8cd1",
   "files": {
     "rl_count_control_v043.pptx": {
-      "bytes": 32183642,
-      "sha256": "308f33e52219852c5ac4d8d454d26237eb2e262cf1592e01ea6c336559e0a2c7"
+      "bytes": 32141662,
+      "sha256": "8da00260f51b1af83aa22ebbe17d38ac033db835c0850423c9d7c89cb1dc8cd1"
     },
     "rl_count_control_v043.pdf": {
-      "bytes": 11414655,
-      "sha256": "d0e289119911a074ec3be80ca8db0de33ee8d9241bdff8116b8777393e8fd00d"
+      "bytes": 11414635,
+      "sha256": "07affb1c275b57cd8b7eda758e15f5a09baa2e3d3357987c8bf9a6d611ead5ee"
     }
   },
   "page_images": [
@@ -18,8 +18,8 @@
       "file": "pages/page-01.jpg",
       "width": 1920,
       "height": 1080,
-      "bytes": 205448,
-      "sha256": "06a9558289339de255afa7ff2bdc955616b8c0d22662b69a68ab22270ac8a25a"
+      "bytes": 203461,
+      "sha256": "cc7e713f6c12f264f3055ab6f3410dfe193c54ef7234d22ab8d0be6c4aad260c"
     },
     {
       "page": 2,
@@ -186,8 +186,8 @@
       "file": "pages/page-22.jpg",
       "width": 1920,
       "height": 1080,
-      "bytes": 112251,
-      "sha256": "944aa986cbdaf9bebf321ae9e5c29c448e0420fd4cde2552d8a78b15d4231340"
+      "bytes": 111392,
+      "sha256": "443717c8b39b7964d9506dfb425823ff9d90ee234854971f0f98b16082ce9d49"
     }
   ],
   "export": "PDF rendered from saved PPTX geometry; not native Microsoft Office export.",
@@ -195,5 +195,7 @@
   "reencoded_photos": 30,
   "new_model_calls": 0,
   "new_training_runs": 0,
-  "original_ppt_unchanged": true
+  "public_student_identifiers_masked": true,
+  "private_submission_ppt_unchanged": true,
+  "speaker_notes_removed": true
 }
