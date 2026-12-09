@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="174" height="44" viewBox="0 0 174 44" role="img" aria-labelledby="title">
+  <title id="title">보고서 PDF 보기</title>
+  <rect x="1" y="4" width="172" height="39" rx="12" fill="#F2DADA"/>
+  <rect x="1" y="1" width="172" height="39" rx="12" fill="#FFF0F0" stroke="#F2C6C6"/>
+  <g transform="translate(16 11)" fill="none" stroke="#B95058" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 1h8l5 5v13H3zM11 1v5h5M6 10h7M6 14h7"/>
+  </g>
+  <text x="45" y="21.5" dominant-baseline="middle" fill="#75434A" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="600">보고서 PDF 보기</text>
+</svg>

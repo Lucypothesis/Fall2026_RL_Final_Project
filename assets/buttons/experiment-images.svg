@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="246" height="44" viewBox="0 0 246 44" role="img" aria-labelledby="title">
+  <title id="title">실제 실험 이미지 다운로드</title>
+  <rect x="1" y="4" width="244" height="39" rx="12" fill="#D7E5EF"/>
+  <rect x="1" y="1" width="244" height="39" rx="12" fill="#EDF6FD" stroke="#C7DDED"/>
+  <g transform="translate(16 11)" fill="none" stroke="#5C86A3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="2" width="18" height="16" rx="3"/>
+    <circle cx="6" cy="7" r="1.5"/>
+    <path d="M3 16l5-5 3 3 4-6 4 6"/>
+  </g>
+  <text x="45" y="21.5" dominant-baseline="middle" fill="#476C86" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="600">실제 실험 이미지 다운로드</text>
+</svg>

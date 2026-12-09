@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="294" height="44" viewBox="0 0 294 44" role="img" aria-labelledby="title">
+  <title id="title">학습된 Q-table 전체 ZIP 다운로드</title>
+  <rect x="1" y="4" width="292" height="39" rx="12" fill="#E3DBEF"/>
+  <rect x="1" y="1" width="292" height="39" rx="12" fill="#F5F0FC" stroke="#DBCBEE"/>
+  <g transform="translate(16 11)" fill="none" stroke="#8B6BA5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2" y="1" width="16" height="18" rx="3"/>
+    <path d="M7 1v5h6V1M10 6v3M10 12v4M7 13l3 3 3-3"/>
+  </g>
+  <text x="45" y="21.5" dominant-baseline="middle" fill="#71518C" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="600">학습된 Q-table 전체 ZIP 다운로드</text>
+</svg>

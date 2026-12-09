@@ -2,9 +2,11 @@
 
 **사과개수딱맞조** · `12026***6 박*연` · `12026***7 이*석`
 
-그림을 그리는 모델은 그대로 두고, 하나를 추가할지·삭제할지·멈출지를 Q-learning과 SARSA로 학습해 규칙·무작위 방법과 비교했습니다.
+그림을 그리는 모델은 그대로 두고 하나를 추가할지, 삭제할지, 멈출지를 Q-learning과 SARSA로 학습해서 규칙, 무작위 방법과 비교했습니다.
 
-[보고서 PDF 보기](reports/rl_count_control_v043.pdf) · [PPT 다운로드](reports/rl_count_control_v043.pptx) · [상세 실행·재현 안내](docs/reproduction.md)
+[![보고서 PDF 보기](assets/buttons/report-pdf.svg)](reports/rl_count_control_v043.pdf)
+[![PPT 다운로드](assets/buttons/report-ppt.svg)](reports/rl_count_control_v043.pptx)
+[![상세 실행·재현 안내](assets/buttons/reproduction.svg)](docs/reproduction.md)
 
 ## 실행 방법
 
@@ -29,7 +31,8 @@ python -m rl_count_control train --output runs/retrained
 
 이미지 모델은 새로 학습하지 않았고, 학습한 Q-table 60개를 공개했습니다.
 
-[학습된 Q-table 전체 ZIP 다운로드](https://github.com/Lucypothesis/Fall2026_RL_Final_Project/releases/download/v1.0.0/trained_q_tables.zip) · [실제 실험 이미지 다운로드](https://github.com/Lucypothesis/Fall2026_RL_Final_Project/releases/download/v1.0.0/final_image_cache.tar.gz)
+[![학습된 Q-table 전체 ZIP 다운로드](assets/buttons/q-tables.svg)](https://github.com/Lucypothesis/Fall2026_RL_Final_Project/releases/download/v1.0.0/trained_q_tables.zip)
+[![실제 실험 이미지 다운로드](assets/buttons/experiment-images.svg)](https://github.com/Lucypothesis/Fall2026_RL_Final_Project/releases/download/v1.0.0/final_image_cache.tar.gz)
 
 ## 보고서
 

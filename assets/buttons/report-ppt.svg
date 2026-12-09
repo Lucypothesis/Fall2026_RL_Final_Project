@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="44" viewBox="0 0 160 44" role="img" aria-labelledby="title">
+  <title id="title">PPT 다운로드</title>
+  <rect x="1" y="4" width="158" height="39" rx="12" fill="#F1E0CE"/>
+  <rect x="1" y="1" width="158" height="39" rx="12" fill="#FFF4E7" stroke="#EED1AF"/>
+  <g transform="translate(16 11)" fill="none" stroke="#B5793B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1 2h18M2 3v11h16V3M10 14v5M6 19l4-5 4 5M6 10l3-3 3 2 3-4"/>
+  </g>
+  <text x="45" y="21.5" dominant-baseline="middle" fill="#7C5733" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="600">PPT 다운로드</text>
+</svg>
