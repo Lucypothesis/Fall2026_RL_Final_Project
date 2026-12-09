@@ -9,8 +9,8 @@
 
 그림을 그리는 모델은 그대로 두고 하나를 추가할지, 삭제할지, 멈출지를 Q-learning과 SARSA로 학습해서 규칙, 무작위 방법과 비교했습니다.
 
-[![보고서 PDF 보기](assets/buttons/report-pdf.svg)](reports/rl_count_control_v043.pdf)
-[![PPT 다운로드](assets/buttons/report-ppt.svg)](reports/rl_count_control_v043.pptx)
+[![보고서 PDF 보기](assets/buttons/report-pdf.svg)](reports/rl_count_control_v044.pdf)
+[![PPT 다운로드](assets/buttons/report-ppt.svg)](reports/rl_count_control_v044.pptx)
 [![상세 실행·재현 안내](assets/buttons/reproduction.svg)](docs/reproduction.md)
 
 ## 🌱 실행 방법

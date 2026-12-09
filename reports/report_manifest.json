@@ -1,15 +1,15 @@
 {
-  "version": "v043",
+  "version": "v044",
   "pages": 22,
-  "source_ppt_sha256": "8da00260f51b1af83aa22ebbe17d38ac033db835c0850423c9d7c89cb1dc8cd1",
+  "source_ppt_sha256": "e3fc5c184531de208c3f9f6c77c2e9ac2be703e1c5dc23fee1b2234d02ca6629",
   "files": {
-    "rl_count_control_v043.pptx": {
-      "bytes": 32141662,
-      "sha256": "8da00260f51b1af83aa22ebbe17d38ac033db835c0850423c9d7c89cb1dc8cd1"
+    "rl_count_control_v044.pptx": {
+      "bytes": 32161209,
+      "sha256": "e3fc5c184531de208c3f9f6c77c2e9ac2be703e1c5dc23fee1b2234d02ca6629"
     },
-    "rl_count_control_v043.pdf": {
-      "bytes": 11414635,
-      "sha256": "07affb1c275b57cd8b7eda758e15f5a09baa2e3d3357987c8bf9a6d611ead5ee"
+    "rl_count_control_v044.pdf": {
+      "bytes": 11414604,
+      "sha256": "d0e3f999ab2c40e271ac3992fac46bb1b656e99a53e2798772972f63fe132997"
     }
   },
   "page_images": [
@@ -18,8 +18,8 @@
       "file": "pages/page-01.jpg",
       "width": 1920,
       "height": 1080,
-      "bytes": 203461,
-      "sha256": "cc7e713f6c12f264f3055ab6f3410dfe193c54ef7234d22ab8d0be6c4aad260c"
+      "bytes": 205294,
+      "sha256": "55cf4ab9e4012b3c28757e8a1db623adc8e58a53b4e79edd2c6598e21fe02405"
     },
     {
       "page": 2,
@@ -178,8 +178,8 @@
       "file": "pages/page-21.jpg",
       "width": 1920,
       "height": 1080,
-      "bytes": 236008,
-      "sha256": "dd4e68a305b0b4872a6348f01a642f6a477bdaad7c295e157793051de20aed49"
+      "bytes": 238167,
+      "sha256": "cb3b4c70e8a9dac50bb1b4431014cba93f26c8e471f3b87f4edde440ae6297c4"
     },
     {
       "page": 22,
@@ -196,6 +196,7 @@
   "new_model_calls": 0,
   "new_training_runs": 0,
   "public_student_identifiers_masked": true,
+  "embedded_thumbnail_refreshed": true,
   "private_submission_ppt_unchanged": true,
   "speaker_notes_removed": true
 }
